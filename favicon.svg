@@ -1,0 +1,8 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Block Stack Blitz</title>
+  <rect width="180" height="180" rx="40" fill="#0C1C22"/>
+  <rect x="26" y="94" width="58" height="58" rx="15" fill="#4CB5F5"/>
+  <rect x="96" y="94" width="58" height="58" rx="15" fill="#4ADE80"/>
+  <rect x="96" y="24" width="58" height="58" rx="15" fill="#FACC15"/>
+  <path d="M60 22 L34 66 H55 L46 82 L78 36 H57 Z" fill="#2DD4BF"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "Block Stack Blitz",
+  "short_name": "Stack Blitz",
+  "description": "A free 8x8 block puzzle: drag pieces onto the board, clear rows and columns, and chain combos for a high score.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1c22",
+  "theme_color": "#0c1c22",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

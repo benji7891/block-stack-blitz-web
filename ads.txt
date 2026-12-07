@@ -1,0 +1,5 @@
+# ads.txt placeholder for Block Stack Blitz (publisher: B2 Mobile Media, Inc.).
+# No advertising account is connected yet. When a Google AdSense account is
+# approved, replace this file with the line Google provides, for example:
+#   google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# (that example uses a dummy ID and must NOT be used as-is).
